@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: uxarray
-  version: "2026.10.1"
+  version: "2026.11.0"
 
 recipe:
   name: ${{ name }}-split
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://github.com/UXARRAY/uxarray/archive/v${{ version }}.tar.gz
-  sha256: b141b28addc8515277dc0a0b6018d44248c65136cb3f307ff4e0110409406076
+  sha256: 784bfaf2b7669e7eecf7377d030a9027ed3755134feb12df12a7712e6408c7b6
 
 build:
   number: 0
@@ -51,7 +51,7 @@ outputs:
         - scikit-learn
         - scipy
         - shapely
-        - xarray
+        - xarray >=2025.11.0
     tests:
       - python:
           imports:
