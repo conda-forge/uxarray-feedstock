@@ -38,7 +38,7 @@ outputs:
         # distributed, bokeh, lz4, cytoolz and jinja2, none of which uxarray uses --
         # it only ever imports dask.array.
         - dask-core
-        - netcdf4
+        - netcdf4 >=1.7.2
         # 0.63 is the first release supporting Python 3.14
         - numba >=0.63
         - numpy
