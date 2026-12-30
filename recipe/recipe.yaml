@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: uxarray
-  version: "2026.11.1"
+  version: "2026.12.0"
 
 recipe:
   name: ${{ name }}-split
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://github.com/UXARRAY/uxarray/archive/v${{ version }}.tar.gz
-  sha256: e314a19e5fdb3fbdc437aaeed66b3412c9b17ccb3ff5cab7d3933f9f8ff712b9
+  sha256: 1db945ac79d5a551679b7b4195d5da6bc718fc4cfe4f9ad25b7a13a0042074d0
 
 build:
   number: 0
