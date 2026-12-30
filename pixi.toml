@@ -5,7 +5,7 @@
 
 [workspace]
 name = "uxarray-feedstock"
-version = "2026.11.6"  # conda-smithy version used to generate this file
+version = "2026.12.22"  # conda-smithy version used to generate this file
 description = "Pixi configuration for conda-forge/uxarray-feedstock"
 authors = ["@conda-forge/uxarray"]
 channels = ["conda-forge"]
